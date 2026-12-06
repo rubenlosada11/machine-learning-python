@@ -1,3 +1,39 @@
+# --- Original de la plantilla 4Geeks ---
 __pycache__
 .env
 .learn
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+
+# --- Cachés y temporales ---
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Datos: no se versiona el dataset (25.000 imágenes, ~800 MB) ---
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+# Se permiten los índices CSV del split (ligeros, garantizan la reproducibilidad)
+!data/processed/splits/
+!data/processed/splits/*.csv
+*.zip
+
+# --- Modelos y checkpoints (pesados, se regeneran entrenando) ---
+models/*
+!models/.gitkeep
+!models/*.json
+*.keras
+*.h5
+*.weights.h5
+checkpoints/

@@ -1,0 +1,136 @@
+{
+  "model_file": "dogs_vs_cats_efficientnetb0.keras",
+  "created_at": "2026-12-06T01:03:40",
+  "sha256": "064420b5d92b58a2bf63fc7e958186066a0e1bd08133fd6a5d0a091ca688f778",
+  "size_mb": 51.23,
+  "architecture": "EfficientNetB0(include_top=False, weights=None) -> GlobalAveragePooling2D -> Dense(128, relu) -> Dense(2, softmax)",
+  "class_names": [
+    "cat",
+    "dog"
+  ],
+  "label_order": {
+    "0": "cat",
+    "1": "dog"
+  },
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": {
+    "color_mode": "rgb",
+    "resize": "tf.image.resize bilinear a 224x224, sin recorte (crop_to_aspect_ratio=False)",
+    "pixel_range": "float32 [0, 255] (EfficientNetB0 incluye Rescaling(1/255) interno)",
+    "function": "src/utils.py::load_image_for_model"
+  },
+  "training": {
+    "run": "optimized",
+    "finished_at": "2026-12-06T00:54:19",
+    "epochs_requested": 30,
+    "epochs_run": 11,
+    "batch_size": 16,
+    "callbacks": [
+      "ModelCheckpoint",
+      "EarlyStopping"
+    ],
+    "patience": 5,
+    "best_epoch_by_val_loss": 6,
+    "best_val_loss": 0.2545403242111206,
+    "best_val_accuracy": 0.8997066020965576,
+    "last_epoch": {
+      "epoch": 11.0,
+      "accuracy": 0.9655330181121826,
+      "epoch_seconds": 1189.4,
+      "loss": 0.09468649327754974,
+      "precision_dog": 0.9633632898330688,
+      "recall_dog": 0.9678784012794495,
+      "val_accuracy": 0.867698073387146,
+      "val_loss": 0.3546842038631439,
+      "val_precision_dog": 0.9515072107315063,
+      "val_recall_dog": 0.7748132348060608
+    },
+    "training_seconds_this_session": 11666.9,
+    "training_seconds_total": 11655.3
+  },
+  "test_metrics": {
+    "model": "models/optimized/best_model.keras",
+    "evaluated_at": "2026-12-06T01:03:13",
+    "test_images": 3750,
+    "keras_evaluate": {
+      "accuracy": 0.897599995136261,
+      "loss": 0.2544806897640228,
+      "precision_dog": 0.879775881767273,
+      "recall_dog": 0.9210666418075562
+    },
+    "accuracy": 0.8976,
+    "loss": 0.2544806897640228,
+    "per_class": {
+      "cat": {
+        "precision": 0.9171796306659206,
+        "recall": 0.8741333333333333,
+        "f1": 0.8951392681594756,
+        "support": 1875
+      },
+      "dog": {
+        "precision": 0.8797758532857871,
+        "recall": 0.9210666666666667,
+        "f1": 0.8999478895257946,
+        "support": 1875
+      }
+    },
+    "macro_f1": 0.8975435788426351,
+    "confusion_matrix": {
+      "labels": [
+        "cat",
+        "dog"
+      ],
+      "rows_true_cols_pred": [
+        [
+          1639,
+          236
+        ],
+        [
+          148,
+          1727
+        ]
+      ]
+    },
+    "errors": 384,
+    "error_rate_by_min_side": {
+      "<150 px": {
+        "error_rate": 0.1387,
+        "n": 137
+      },
+      "150-249 px": {
+        "error_rate": 0.0769,
+        "n": 533
+      },
+      "250-349 px": {
+        "error_rate": 0.1034,
+        "n": 1015
+      },
+      ">=350 px": {
+        "error_rate": 0.1061,
+        "n": 2065
+      }
+    },
+    "mean_confidence_correct": 0.9462864398956299,
+    "mean_confidence_errors": 0.7645959854125977,
+    "checkpoint_weights_match_restored": true
+  },
+  "versions": {
+    "python": "3.14.6",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5"
+  },
+  "split": {
+    "seed": 42,
+    "fractions": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "index_files": "data/processed/splits/{train,val,test}.csv"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-05T18:50:17",
+  "source": "https://storage.googleapis.com/datascience-materials/dogs-vs-cats.zip",
+  "zip_md5": "d76aa074be975ab4e4ad94e1f862b478",
+  "total_files": 25000,
+  "per_class": {
+    "cat": 12500,
+    "dog": 12500
+  },
+  "invalid_names": 0,
+  "invalid_images": 0,
+  "formats": {
+    "JPEG": 25000
+  },
+  "color_modes": {
+    "RGB": 25000
+  },
+  "duplicate_files": 11,
+  "duplicate_groups": 5,
+  "duplicates_removed": 6,
+  "width": {
+    "count": 25000.0,
+    "mean": 404.1,
+    "std": 109.0,
+    "min": 42.0,
+    "25%": 323.0,
+    "50%": 447.0,
+    "75%": 499.0,
+    "max": 1050.0
+  },
+  "height": {
+    "count": 25000.0,
+    "mean": 360.5,
+    "std": 97.0,
+    "min": 32.0,
+    "25%": 301.0,
+    "50%": 374.0,
+    "75%": 421.0,
+    "max": 768.0
+  },
+  "aspect_ratio": {
+    "count": 25000.0,
+    "mean": 1.157,
+    "std": 0.292,
+    "min": 0.307,
+    "25%": 0.93,
+    "50%": 1.271,
+    "75%": 1.337,
+    "max": 5.909
+  },
+  "split_seed": 42,
+  "split_fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_sizes": {
+    "train": 17495,
+    "val": 3749,
+    "test": 3750
+  },
+  "split_per_class": {
+    "train": {
+      "cat": 8747,
+      "dog": 8748
+    },
+    "val": {
+      "cat": 1875,
+      "dog": 1874
+    },
+    "test": {
+      "cat": 1875,
+      "dog": 1875
+    }
+  }
+}

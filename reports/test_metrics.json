@@ -1,0 +1,67 @@
+{
+  "model": "models/optimized/best_model.keras",
+  "evaluated_at": "2026-12-06T01:03:13",
+  "test_images": 3750,
+  "keras_evaluate": {
+    "accuracy": 0.897599995136261,
+    "loss": 0.2544806897640228,
+    "precision_dog": 0.879775881767273,
+    "recall_dog": 0.9210666418075562
+  },
+  "accuracy": 0.8976,
+  "loss": 0.2544806897640228,
+  "per_class": {
+    "cat": {
+      "precision": 0.9171796306659206,
+      "recall": 0.8741333333333333,
+      "f1": 0.8951392681594756,
+      "support": 1875
+    },
+    "dog": {
+      "precision": 0.8797758532857871,
+      "recall": 0.9210666666666667,
+      "f1": 0.8999478895257946,
+      "support": 1875
+    }
+  },
+  "macro_f1": 0.8975435788426351,
+  "confusion_matrix": {
+    "labels": [
+      "cat",
+      "dog"
+    ],
+    "rows_true_cols_pred": [
+      [
+        1639,
+        236
+      ],
+      [
+        148,
+        1727
+      ]
+    ]
+  },
+  "errors": 384,
+  "error_rate_by_min_side": {
+    "<150 px": {
+      "error_rate": 0.1387,
+      "n": 137
+    },
+    "150-249 px": {
+      "error_rate": 0.0769,
+      "n": 533
+    },
+    "250-349 px": {
+      "error_rate": 0.1034,
+      "n": 1015
+    },
+    ">=350 px": {
+      "error_rate": 0.1061,
+      "n": 2065
+    }
+  },
+  "mean_confidence_correct": 0.9462864398956299,
+  "mean_confidence_errors": 0.7645959854125977,
+  "checkpoint_weights_match_restored": true,
+  "classification_report": "              precision    recall  f1-score   support\n\n         cat     0.9172    0.8741    0.8951      1875\n         dog     0.8798    0.9211    0.8999      1875\n\n    accuracy                         0.8976      3750\n   macro avg     0.8985    0.8976    0.8975      3750\nweighted avg     0.8985    0.8976    0.8975      3750\n"
+}
